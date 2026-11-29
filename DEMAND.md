@@ -1,8 +1,8 @@
 # Demand Signals — Hacker News + Reddit
 
-> Auto-scanned every hour by GitHub Actions via the free HN Algolia API. Only **real discussions** from the last 168h where people talk about federal contracting pain points. Updated 2026-11-29 00:38 UTC.
+> Auto-scanned every hour by GitHub Actions via the free HN Algolia API. Only **real discussions** from the last 168h where people talk about federal contracting pain points. Updated 2026-11-29 08:46 UTC.
 
-**Signals found:** 11 · queries: "government contracting", "federal contract", "federal contracts", "government contracts", "SAM.gov", "8(a) certification", "8(a) company", "set-aside contract", "set-aside" "federal", "govcon", "RFP response", "federal proposal", "federal contractor", "contracting officer", "federal procurement"
+**Signals found:** 10 · queries: "government contracting", "federal contract", "federal contracts", "government contracts", "SAM.gov", "8(a) certification", "8(a) company", "set-aside contract", "set-aside" "federal", "govcon", "RFP response", "federal proposal", "federal contractor", "contracting officer", "federal procurement"
 
 ## Discussions
 
@@ -13,7 +13,6 @@
 - **[Assuming on-prem is coming back in full force, it could be a nice payday for 0xide (<a href="https:&#x2F;&#x2F](https://news.ycombinator.com/item?id=50666375)** · comment · sheepscreek · ⬆0 💬0 · 11-27 14:03 UTC · q=`"government contracts"`
 - **[&quot;No one ever got fired for buying IBM.&quot;<p>MSFT as a vendor has always offered lower than industry av](https://news.ycombinator.com/item?id=50631157)** · comment · anoojb · ⬆0 💬0 · 11-24 19:51 UTC · q=`"government contracts"`
 - **[At this point government contracts have created many billionaires. Without the government press to &#x27;expla](https://news.ycombinator.com/item?id=50602847)** · comment · throwaway85825 · ⬆0 💬0 · 11-24 18:25 UTC · q=`"government contracts"`
-- **[Unfortunately, the US government has a history of epic bungles when they’ve tried to handle munitions producti](https://news.ycombinator.com/item?id=50588982)** · comment · jandrewrogers · ⬆0 💬0 · 11-22 04:59 UTC · q=`"government contracts"`
 - **[On the government sites you mention, it&#x27;s worth checking for an official API before wrapping the front en](https://news.ycombinator.com/item?id=50455811)** · comment · mdutt2399 · ⬆0 💬0 · 11-25 12:45 UTC · q=`"SAM.gov"`
 - **[Trades will be very safe for a long while.  Plumbing, Electrical and others are in massive demand.  Robots wil](https://news.ycombinator.com/item?id=50600771)** · comment · freddealmeida · ⬆0 💬0 · 11-24 00:12 UTC · q=`"SAM.gov"`
 - **[&gt; Trump said he&#x27;ll stop the DOJ, NSA, SEC from investigating...for now.<p>And he has the means to prev](https://news.ycombinator.com/item?id=50611576)** · comment · dofm · ⬆0 💬0 · 11-23 18:17 UTC · q=`"federal contractor"`
