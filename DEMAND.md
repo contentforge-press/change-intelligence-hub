@@ -1,8 +1,8 @@
 # Demand Signals — Hacker News + Reddit
 
-> Auto-scanned every hour by GitHub Actions via the free HN Algolia API. Only **real discussions** from the last 168h where people talk about federal contracting pain points. Updated 2026-11-30 22:35 UTC.
+> Auto-scanned every hour by GitHub Actions via the free HN Algolia API. Only **real discussions** from the last 168h where people talk about federal contracting pain points. Updated 2026-12-01 11:50 UTC.
 
-**Signals found:** 22 · queries: "government contracting", "federal contract", "federal contracts", "government contracts", "SAM.gov", "8(a) certification", "8(a) company", "set-aside contract", "set-aside" "federal", "govcon", "RFP response", "federal proposal", "federal contractor", "contracting officer", "federal procurement"
+**Signals found:** 11 · queries: "government contracting", "federal contract", "federal contracts", "government contracts", "SAM.gov", "8(a) certification", "8(a) company", "set-aside contract", "set-aside" "federal", "govcon", "RFP response", "federal proposal", "federal contractor", "contracting officer", "federal procurement"
 
 ## Discussions
 
@@ -16,19 +16,7 @@
 - **[&quot;No one ever got fired for buying IBM.&quot;<p>MSFT as a vendor has always offered lower than industry av](https://news.ycombinator.com/item?id=50631157)** · comment · anoojb · ⬆0 💬0 · 11-24 19:51 UTC · q=`"government contracts"`
 - **[At this point government contracts have created many billionaires. Without the government press to &#x27;expla](https://news.ycombinator.com/item?id=50602847)** · comment · throwaway85825 · ⬆0 💬0 · 11-24 18:25 UTC · q=`"government contracts"`
 - **[On the government sites you mention, it&#x27;s worth checking for an official API before wrapping the front en](https://news.ycombinator.com/item?id=50455811)** · comment · mdutt2399 · ⬆0 💬0 · 11-25 12:45 UTC · q=`"SAM.gov"`
-- **[Trades will be very safe for a long while.  Plumbing, Electrical and others are in massive demand.  Robots wil](https://news.ycombinator.com/item?id=50600771)** · comment · freddealmeida · ⬆0 💬0 · 11-24 00:12 UTC · q=`"SAM.gov"`
 - **[Yes, but for a few weeks you&#x27;ll only be able to use it if you&#x27;re in the federal government or an  IT](https://news.ycombinator.com/item?id=50699609)** · comment · antonvs · ⬆0 💬0 · 11-30 17:49 UTC · q=`"federal contractor"`
-### Reddit (source: pullpush)
-
-**[Starting Contracting in Huntsville](https://www.reddit.com/r/GovernmentContracting/comments/1x3srn1/starting_contracting_in_huntsville/)** · reddit r/GovernmentContracting (archive) · ⬆1
-**[Why 90% of small contractors never bid on SAM.gov (And 5 awards under $1M that just passed)](https://www.reddit.com/r/GovernmentContracting/comments/1x3neel/why_90_of_small_contractors_never_bid_on_samgov/)** · reddit r/GovernmentContracting (archive) · ⬆1
-**[How to find mentor in the mentor-protege program?](https://www.reddit.com/r/GovernmentContracting/comments/1x2f8je/how_to_find_mentor_in_the_mentorprotege_program/)** · reddit r/GovernmentContracting (archive) · ⬆1
-**[Is anyone preparing for the new DoD supply chain mapping requirements coming in 2027?](https://www.reddit.com/r/GovernmentContracting/comments/1x2cfdn/is_anyone_preparing_for_the_new_dod_supply_chain/)** · reddit r/GovernmentContracting (archive) · ⬆1
-**[Is this a normal non-compete/non-circumvention agreement for a small government IT subcontractor?](https://www.reddit.com/r/GovernmentContracting/comments/1x24bs7/is_this_a_normal_noncompetenoncircumvention/)** · reddit r/GovernmentContracting (archive) · ⬆1
-**[Half a day into a solicitation, then the deal breaker on page 84. How do you decide which bids to wa](https://www.reddit.com/r/GovernmentContracting/comments/1x1s3n9/half_a_day_into_a_solicitation_then_the_deal/)** · reddit r/GovernmentContracting (archive) · ⬆1
-**[Base salary + hourly pay structure on a consulting contract with a city utility (California). Normal](https://www.reddit.com/r/GovernmentContracting/comments/1x161so/base_salary_hourly_pay_structure_on_a_consulting/)** · reddit r/GovernmentContracting (archive) · ⬆1
-**[SBA 8(a) question](https://www.reddit.com/r/GovernmentContracting/comments/1x0pq6t/sba_8a_question/)** · reddit r/GovernmentContracting (archive) · ⬆1
-
 
 ---
 
