@@ -1,11 +1,12 @@
 # Demand Signals — Hacker News + Reddit
 
-> Auto-scanned every hour by GitHub Actions via the free HN Algolia API. Only **real discussions** from the last 168h where people talk about federal contracting pain points. Updated 2026-12-06 00:03 UTC.
+> Auto-scanned every hour by GitHub Actions via the free HN Algolia API. Only **real discussions** from the last 168h where people talk about federal contracting pain points. Updated 2026-12-06 07:31 UTC.
 
 **Signals found:** 21 · queries: "government contracting", "federal contract", "federal contracts", "government contracts", "SAM.gov", "8(a) certification", "8(a) company", "set-aside contract", "set-aside" "federal", "govcon", "RFP response", "federal proposal", "federal contractor", "contracting officer", "federal procurement"
 
 ## Discussions
 
+- **[I genuinely don’t see how Anthropic are worse (or better) than any other AI company.<p>If AI is a genuine thre](https://news.ycombinator.com/item?id=50777628)** · comment · teamonkey · ⬆0 💬0 · 12-06 01:07 UTC · q=`"government contracts"`
 - **[Depends on what they have to lose. In case of all big AI labs, that includes at the very least a lot of govern](https://news.ycombinator.com/item?id=50775641)** · comment · lxgr · ⬆0 💬0 · 12-05 20:35 UTC · q=`"government contracts"`
 - **[I work at one of these companies, and government contracts do not work this way.<p>You seem to be both imagini](https://news.ycombinator.com/item?id=50762585)** · comment · joshuamorton · ⬆0 💬0 · 12-05 19:59 UTC · q=`"government contracts"`
 - **[You seem to forget that all big techs have government contracts, people working on these government contracts ](https://news.ycombinator.com/item?id=50762585)** · comment · coliveira · ⬆0 💬0 · 12-05 18:37 UTC · q=`"government contracts"`
@@ -15,7 +16,6 @@
 - **[Hi HN, I&#x27;m Jason and I&#x27;ve spent my career leading engineering and security at small companies. Most ](https://news.ycombinator.com/item?id=50751471)** · comment · jhbarnett · ⬆0 💬0 · 12-03 19:54 UTC · q=`"government contracts"`
 - **[Elon&#x27;s gift has always been that he&#x27;s a very good bullshitter who is technical enough to make people](https://news.ycombinator.com/item?id=50730556)** · comment · CuriouslyC · ⬆0 💬0 · 12-03 14:17 UTC · q=`"government contracts"`
 - **[&gt;1) Until LLMs, Amazon could not make AWS better by reading all your data. Model labs conceivably could use](https://news.ycombinator.com/item?id=50721809)** · comment · entropicdrifter · ⬆0 💬0 · 12-02 20:11 UTC · q=`"government contracts"`
-- **[DoW was quite catastrophic to them , they got totally kicked out of most government contracts and subcontracto](https://news.ycombinator.com/item?id=50699609)** · comment · xvector · ⬆0 💬0 · 12-01 22:51 UTC · q=`"government contracts"`
 - **[Yes, but for a few weeks you&#x27;ll only be able to use it if you&#x27;re in the federal government or an  IT](https://news.ycombinator.com/item?id=50699609)** · comment · antonvs · ⬆0 💬0 · 11-30 17:49 UTC · q=`"federal contractor"`
 ### Reddit (source: pullpush)
 
