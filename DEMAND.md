@@ -1,8 +1,8 @@
 # Demand Signals — Hacker News + Reddit
 
-> Auto-scanned every hour by GitHub Actions via the free HN Algolia API. Only **real discussions** from the last 168h where people talk about federal contracting pain points. Updated 2026-12-08 20:26 UTC.
+> Auto-scanned every hour by GitHub Actions via the free HN Algolia API. Only **real discussions** from the last 168h where people talk about federal contracting pain points. Updated 2026-12-09 05:44 UTC.
 
-**Signals found:** 10 · queries: "government contracting", "federal contract", "federal contracts", "government contracts", "SAM.gov", "8(a) certification", "8(a) company", "set-aside contract", "set-aside" "federal", "govcon", "RFP response", "federal proposal", "federal contractor", "contracting officer", "federal procurement"
+**Signals found:** 20 · queries: "government contracting", "federal contract", "federal contracts", "government contracts", "SAM.gov", "8(a) certification", "8(a) company", "set-aside contract", "set-aside" "federal", "govcon", "RFP response", "federal proposal", "federal contractor", "contracting officer", "federal procurement"
 
 ## Discussions
 
@@ -16,6 +16,17 @@
 - **[So let&#x27;s get this completely straight: you are saying that the only AI lab that stood up against domestic](https://news.ycombinator.com/item?id=50768834)** · comment · consumer451 · ⬆0 💬0 · 12-05 06:46 UTC · q=`"government contracts"`
 - **[Nvidia was fine when they were making small potato billions and they will still be fine if they return to it. ](https://news.ycombinator.com/item?id=50753804)** · comment · gessha · ⬆0 💬0 · 12-04 13:14 UTC · q=`"government contracts"`
 - **[Hi HN, I&#x27;m Jason and I&#x27;ve spent my career leading engineering and security at small companies. Most ](https://news.ycombinator.com/item?id=50751471)** · comment · jhbarnett · ⬆0 💬0 · 12-03 19:54 UTC · q=`"government contracts"`
+### Reddit (source: pullpush)
+
+**[Starting Contracting in Huntsville](https://www.reddit.com/r/GovernmentContracting/comments/1x3srn1/starting_contracting_in_huntsville/)** · reddit r/GovernmentContracting (archive) · ⬆1
+**[Why 90% of small contractors never bid on SAM.gov (And 5 awards under $1M that just passed)](https://www.reddit.com/r/GovernmentContracting/comments/1x3neel/why_90_of_small_contractors_never_bid_on_samgov/)** · reddit r/GovernmentContracting (archive) · ⬆1
+**[How to find mentor in the mentor-protege program?](https://www.reddit.com/r/GovernmentContracting/comments/1x2f8je/how_to_find_mentor_in_the_mentorprotege_program/)** · reddit r/GovernmentContracting (archive) · ⬆1
+**[Is anyone preparing for the new DoD supply chain mapping requirements coming in 2027?](https://www.reddit.com/r/GovernmentContracting/comments/1x2cfdn/is_anyone_preparing_for_the_new_dod_supply_chain/)** · reddit r/GovernmentContracting (archive) · ⬆1
+**[Is this a normal non-compete/non-circumvention agreement for a small government IT subcontractor?](https://www.reddit.com/r/GovernmentContracting/comments/1x24bs7/is_this_a_normal_noncompetenoncircumvention/)** · reddit r/GovernmentContracting (archive) · ⬆1
+**[Half a day into a solicitation, then the deal breaker on page 84. How do you decide which bids to wa](https://www.reddit.com/r/GovernmentContracting/comments/1x1s3n9/half_a_day_into_a_solicitation_then_the_deal/)** · reddit r/GovernmentContracting (archive) · ⬆1
+**[Base salary + hourly pay structure on a consulting contract with a city utility (California). Normal](https://www.reddit.com/r/GovernmentContracting/comments/1x161so/base_salary_hourly_pay_structure_on_a_consulting/)** · reddit r/GovernmentContracting (archive) · ⬆1
+**[SBA 8(a) question](https://www.reddit.com/r/GovernmentContracting/comments/1x0pq6t/sba_8a_question/)** · reddit r/GovernmentContracting (archive) · ⬆1
+
 
 ---
 
