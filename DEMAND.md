@@ -1,11 +1,12 @@
 # Demand Signals — Hacker News + Reddit
 
-> Auto-scanned every hour by GitHub Actions via the free HN Algolia API. Only **real discussions** from the last 168h where people talk about federal contracting pain points. Updated 2026-12-11 03:26 UTC.
+> Auto-scanned every hour by GitHub Actions via the free HN Algolia API. Only **real discussions** from the last 168h where people talk about federal contracting pain points. Updated 2026-12-11 20:52 UTC.
 
 **Signals found:** 19 · queries: "government contracting", "federal contract", "federal contracts", "government contracts", "SAM.gov", "8(a) certification", "8(a) company", "set-aside contract", "set-aside" "federal", "govcon", "RFP response", "federal proposal", "federal contractor", "contracting officer", "federal procurement"
 
 ## Discussions
 
+- **[The main reason that the other replies missed: There&#x27;s quite a lot of stuff that sits between you and the](https://news.ycombinator.com/item?id=50836838)** · comment · ux266478 · ⬆0 💬0 · 12-11 19:09 UTC · q=`"government contracts"`
 - **[Government contracts are at about 10% of SpaceX revenue, and NASA and others are really worried about the pend](https://news.ycombinator.com/item?id=50794287)** · comment · sqrt_1 · ⬆0 💬0 · 12-07 21:41 UTC · q=`"government contracts"`
 - **[Collecting public information from the public web for many use cases that I have personally seen companies do.](https://news.ycombinator.com/item?id=50797112)** · comment · ushtaritk421 · ⬆0 💬0 · 12-07 21:01 UTC · q=`"government contracts"`
 - **[I genuinely don’t see how Anthropic are worse (or better) than any other AI company.<p>If AI is a genuine thre](https://news.ycombinator.com/item?id=50777628)** · comment · teamonkey · ⬆0 💬0 · 12-06 01:07 UTC · q=`"government contracts"`
@@ -14,7 +15,6 @@
 - **[You seem to forget that all big techs have government contracts, people working on these government contracts ](https://news.ycombinator.com/item?id=50762585)** · comment · coliveira · ⬆0 💬0 · 12-05 18:37 UTC · q=`"government contracts"`
 - **[You drastically underestimate the span of the silencing tendrils of government contracts if you don&#x27;t thi](https://news.ycombinator.com/item?id=50762585)** · comment · cassonmars · ⬆0 💬0 · 12-05 08:32 UTC · q=`"government contracts"`
 - **[So let&#x27;s get this completely straight: you are saying that the only AI lab that stood up against domestic](https://news.ycombinator.com/item?id=50768834)** · comment · consumer451 · ⬆0 💬0 · 12-05 06:46 UTC · q=`"government contracts"`
-- **[Nvidia was fine when they were making small potato billions and they will still be fine if they return to it. ](https://news.ycombinator.com/item?id=50753804)** · comment · gessha · ⬆0 💬0 · 12-04 13:14 UTC · q=`"government contracts"`
 ### Reddit (source: pullpush)
 
 **[Starting Contracting in Huntsville](https://www.reddit.com/r/GovernmentContracting/comments/1x3srn1/starting_contracting_in_huntsville/)** · reddit r/GovernmentContracting (archive) · ⬆1
