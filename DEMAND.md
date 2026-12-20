@@ -1,11 +1,13 @@
 # Demand Signals — Hacker News + Reddit
 
-> Auto-scanned every hour by GitHub Actions via the free HN Algolia API. Only **real discussions** from the last 168h where people talk about federal contracting pain points. Updated 2026-12-19 22:08 UTC.
+> Auto-scanned every hour by GitHub Actions via the free HN Algolia API. Only **real discussions** from the last 168h where people talk about federal contracting pain points. Updated 2026-12-20 00:57 UTC.
 
-**Signals found:** 2 · queries: "government contracting", "federal contract", "federal contracts", "government contracts", "SAM.gov", "8(a) certification", "8(a) company", "set-aside contract", "set-aside" "federal", "govcon", "RFP response", "federal proposal", "federal contractor", "contracting officer", "federal procurement"
+**Signals found:** 4 · queries: "government contracting", "federal contract", "federal contracts", "government contracts", "SAM.gov", "8(a) certification", "8(a) company", "set-aside contract", "set-aside" "federal", "govcon", "RFP response", "federal proposal", "federal contractor", "contracting officer", "federal procurement"
 
 ## Discussions
 
+- **[This will be an unpopular opinion but if something simple can take out infrastructure then perhaps government ](https://news.ycombinator.com/item?id=50971964)** · comment · Bender · ⬆0 💬0 · 12-20 00:29 UTC · q=`"government contracts"`
+- **[One of the reasons Google is a monopoly is because they get a bunch of tax breaks and government contracts tha](https://news.ycombinator.com/item?id=50928360)** · comment · KetoManx64 · ⬆0 💬0 · 12-19 22:08 UTC · q=`"government contracts"`
 - **[In case no one had noticed, Musk&#x27;s business interests tend to gravitate toward government subsidy.<p>Tesl](https://news.ycombinator.com/item?id=50934670)** · comment · jqpabc123 · ⬆0 💬0 · 12-17 14:01 UTC · q=`"government contracts"`
 - **[What could their &quot;connections and influence&quot; even really do in this case? They&#x27;ve lost so much ](https://news.ycombinator.com/item?id=50889233)** · comment · jjice · ⬆0 💬0 · 12-14 16:00 UTC · q=`"government contracts"`
 
