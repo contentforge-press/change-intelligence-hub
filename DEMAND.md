@@ -1,8 +1,8 @@
 # Demand Signals — Hacker News + Reddit
 
-> Auto-scanned every hour by GitHub Actions via the free HN Algolia API. Only **real discussions** from the last 168h where people talk about federal contracting pain points. Updated 2026-12-28 06:31 UTC.
+> Auto-scanned every hour by GitHub Actions via the free HN Algolia API. Only **real discussions** from the last 168h where people talk about federal contracting pain points. Updated 2026-12-28 17:48 UTC.
 
-**Signals found:** 8 · queries: "government contracting", "federal contract", "federal contracts", "government contracts", "SAM.gov", "8(a) certification", "8(a) company", "set-aside contract", "set-aside" "federal", "govcon", "RFP response", "federal proposal", "federal contractor", "contracting officer", "federal procurement"
+**Signals found:** 7 · queries: "government contracting", "federal contract", "federal contracts", "government contracts", "SAM.gov", "8(a) certification", "8(a) company", "set-aside contract", "set-aside" "federal", "govcon", "RFP response", "federal proposal", "federal contractor", "contracting officer", "federal procurement"
 
 ## Discussions
 
@@ -13,7 +13,6 @@
 - **[Text here:<p>Opus 5.6<p>After spending a couple more hours with Opus 5.6, here is a summary:<p>&gt; Opus 5.6 i](https://news.ycombinator.com/item?id=51017524)** · comment · wg0 · ⬆0 💬0 · 12-23 02:33 UTC · q=`"government contracts"`
 - **[Based on a few minutes of Googling, this doesn&#x27;t seem right. Here in 2026 a lot of their revenue is from ](https://news.ycombinator.com/item?id=51012156)** · comment · arrosenberg · ⬆0 💬0 · 12-23 02:16 UTC · q=`"government contracts"`
 - **[On the flip side - a lot of SpaceX even to this day comes from government contracts and tax payer funded resea](https://news.ycombinator.com/item?id=51012156)** · comment · manquer · ⬆0 💬0 · 12-23 01:24 UTC · q=`"government contracts"`
-- **[So Anthropic has basically the same standing in the DoD as Deepseek does in wider federal procurement.](https://news.ycombinator.com/item?id=50988103)** · comment · formerly_proven · ⬆0 💬0 · 12-21 16:41 UTC · q=`"federal procurement"`
 
 ---
 
