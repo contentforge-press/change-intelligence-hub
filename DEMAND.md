@@ -1,12 +1,13 @@
 # Demand Signals — Hacker News + Reddit
 
-> Auto-scanned every hour by GitHub Actions via the free HN Algolia API. Only **real discussions** from the last 168h where people talk about federal contracting pain points. Updated 2026-12-28 17:48 UTC.
+> Auto-scanned every hour by GitHub Actions via the free HN Algolia API. Only **real discussions** from the last 168h where people talk about federal contracting pain points. Updated 2026-12-29 01:54 UTC.
 
-**Signals found:** 7 · queries: "government contracting", "federal contract", "federal contracts", "government contracts", "SAM.gov", "8(a) certification", "8(a) company", "set-aside contract", "set-aside" "federal", "govcon", "RFP response", "federal proposal", "federal contractor", "contracting officer", "federal procurement"
+**Signals found:** 8 · queries: "government contracting", "federal contract", "federal contracts", "government contracts", "SAM.gov", "8(a) certification", "8(a) company", "set-aside contract", "set-aside" "federal", "govcon", "RFP response", "federal proposal", "federal contractor", "contracting officer", "federal procurement"
 
 ## Discussions
 
-- **[I&#x27;m not sure large corporations that have a history of government contracting even deserve to be called p](https://news.ycombinator.com/item?id=50996047)** · comment · chaosharmonic · ⬆0 💬0 · 12-21 22:22 UTC · q=`"government contracting"`
+- **[The thing that really hurts them, isn&#x27;t the money, it&#x27;s the bad press, and the hit that causes to th](https://news.ycombinator.com/item?id=51093851)** · comment · skissane · ⬆0 💬0 · 12-29 00:17 UTC · q=`"government contracts"`
+- **[Responding like that I can only assume you&#x27;re &quot;connected&quot; as well. You guys are pretty good at ](https://news.ycombinator.com/item?id=51083354)** · comment · afpx · ⬆0 💬0 · 12-28 23:35 UTC · q=`"government contracts"`
 - **[&gt; On the flip side - a lot of SpaceX even to this day comes from government contracts and tax payer funded ](https://news.ycombinator.com/item?id=51012156)** · comment · cryptonector · ⬆0 💬0 · 12-24 06:05 UTC · q=`"government contracts"`
 - **[That&#x27;s already reality. North Korea can already  download (and likely already has downloaded <i>[0]</i>) ](https://news.ycombinator.com/item?id=51020354)** · comment · ImPostingOnHN · ⬆0 💬0 · 12-23 15:18 UTC · q=`"government contracts"`
 - **[&quot;Government supported&quot; is probably the most accurate description, between the SpaceX non-Starship re](https://news.ycombinator.com/item?id=51012156)** · comment · ethbr1 · ⬆0 💬0 · 12-23 14:43 UTC · q=`"government contracts"`
